@@ -1,0 +1,12 @@
+{
+	"name": "conseil-conjugal-wp",
+	"private": true,
+	"description": "Thème WordPress du site de Claude Lévy-Desruet, avec un WordPress local (Playground).",
+	"scripts": {
+		"start": "wp-playground-cli server --port=9401 --mount=./conseil-conjugal:/wordpress/wp-content/themes/conseil-conjugal --blueprint=./blueprint.json --login",
+		"zip": "rm -f conseil-conjugal.zip && zip -rq conseil-conjugal.zip conseil-conjugal -x '*.DS_Store'"
+	},
+	"devDependencies": {
+		"@wp-playground/cli": "^3.1.67"
+	}
+}

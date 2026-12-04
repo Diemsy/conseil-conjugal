@@ -1,0 +1,27 @@
+{
+	"$schema": "https://playground.wordpress.net/blueprint-schema.json",
+	"landingPage": "/",
+	"preferredVersions": {
+		"php": "8.2",
+		"wp": "latest"
+	},
+	"login": true,
+	"steps": [
+		{
+			"step": "setSiteOptions",
+			"options": {
+				"blogname": "Claude Lévy-Desruet",
+				"blogdescription": "Conseil conjugal et familial · Enghien-les-Bains",
+				"timezone_string": "Europe/Paris"
+			}
+		},
+		{
+			"step": "runPHP",
+			"code": "<?php require '/wordpress/wp-load.php'; global $wp_rewrite; $wp_rewrite->set_permalink_structure('/%postname%/'); flush_rewrite_rules();"
+		},
+		{
+			"step": "activateTheme",
+			"themeFolderName": "conseil-conjugal"
+		}
+	]
+}

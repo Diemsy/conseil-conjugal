@@ -1,0 +1,50 @@
+# Site WordPress de Claude Lévy-Desruet
+
+Thème WordPress sur mesure (thème « bloc ») pour le cabinet de conseil conjugal et familial d'Enghien-les-Bains, avec un WordPress local pour le tester.
+
+## Lancer le site en local
+
+Il faut seulement Node.js : WordPress Playground fait tourner WordPress sans PHP ni base de données à installer.
+
+```bash
+npm install
+npm start
+```
+
+Le site s'ouvre sur http://localhost:9401 (connecté en administrateur). Chaque démarrage repart d'un WordPress neuf : les modifications faites dans l'administration ne sont pas conservées, celles des fichiers du thème oui.
+
+## Ce que fait le thème
+
+À l'activation, le thème crée automatiquement (sans toucher aux pages existantes) :
+
+- les pages Accueil, Pourquoi consulter, Les séances, Qui suis-je, Prendre RDV et Mentions légales, remplies avec leur contenu ;
+- la page d'accueil statique ;
+- le menu principal.
+
+Tout le contenu reste modifiable dans l'éditeur de blocs. Les sections sont aussi disponibles comme compositions (catégorie « Conseil conjugal ») pour les réinsérer.
+
+| Fichier | Rôle |
+| --- | --- |
+| `theme.json` | Couleurs, polices, tailles, boutons |
+| `assets/css/theme.css` | Mise en page des sections |
+| `assets/js/theme.js` | Flèches du carrousel de témoignages |
+| `templates/`, `parts/` | Gabarits (accueil, pages, articles, 404) et en-tête / pied |
+| `patterns/` | Contenu de chaque page et sections réutilisables |
+| `inc/setup.php` | Création des pages et du menu à l'activation |
+| `inc/contact-form.php` | Formulaire `[cc_formulaire_contact]` envoyé par e-mail |
+
+## Mettre en ligne
+
+1. `npm run zip` crée `conseil-conjugal.zip`.
+2. Dans l'administration du WordPress hébergé : Apparence → Thèmes → Ajouter → Téléverser, puis Activer.
+3. Réglages → Permaliens : choisir « Titre de la publication ».
+4. Réglages → Général : titre « Claude Lévy-Desruet », slogan « Conseil conjugal et familial · Enghien-les-Bains », e-mail d'administration = adresse qui doit recevoir les demandes de rendez-vous.
+5. Installer une extension SMTP (par exemple WP Mail SMTP) pour que les e-mails du formulaire arrivent bien.
+
+## Reste à faire
+
+- Remplacer la photo provisoire (page d'accueil) par la photo de Claude Lévy-Desruet.
+- Ajouter l'extrait audio IDFM 98 (bloc Audio dans la page Qui suis-je).
+- Compléter les mentions légales (SIRET, hébergeur, crédits).
+- Héberger les polices localement pour le RGPD (elles sont chargées depuis Google Fonts).
+- Ajouter les deux avis Google encore incomplets (D.-M. S., J. D.) dans `patterns/temoignages.php`.

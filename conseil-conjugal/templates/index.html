@@ -1,0 +1,35 @@
+<!-- wp:template-part {"slug":"header","tagName":"header","className":"cc-site-header"} /-->
+
+<!-- wp:group {"tagName":"main","className":"cc-main","layout":{"type":"default"}} -->
+<main class="wp-block-group cc-main"><!-- wp:group {"className":"cc-phead","layout":{"type":"constrained"}} -->
+<div class="wp-block-group cc-phead"><!-- wp:heading {"level":1,"className":"cc-blog-title"} -->
+<h1 class="wp-block-heading cc-blog-title">Articles</h1>
+<!-- /wp:heading --></div>
+<!-- /wp:group -->
+
+<!-- wp:group {"className":"cc-band","layout":{"type":"constrained","contentSize":"760px"}} -->
+<div class="wp-block-group cc-band"><!-- wp:query {"queryId":1,"query":{"perPage":10,"pages":0,"offset":0,"postType":"post","order":"desc","orderBy":"date","inherit":true}} -->
+<div class="wp-block-query"><!-- wp:post-template -->
+<!-- wp:post-title {"isLink":true,"level":2} /-->
+
+<!-- wp:post-date /-->
+
+<!-- wp:post-excerpt /-->
+<!-- /wp:post-template -->
+
+<!-- wp:query-pagination -->
+<!-- wp:query-pagination-previous /-->
+
+<!-- wp:query-pagination-next /-->
+<!-- /wp:query-pagination -->
+
+<!-- wp:query-no-results -->
+<!-- wp:paragraph -->
+<p>Aucun article pour le moment.</p>
+<!-- /wp:paragraph -->
+<!-- /wp:query-no-results --></div>
+<!-- /wp:query --></div>
+<!-- /wp:group --></main>
+<!-- /wp:group -->
+
+<!-- wp:template-part {"slug":"footer","tagName":"footer","className":"cc-site-footer"} /-->
