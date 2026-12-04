@@ -1,9 +1,5 @@
 {
 	"$schema": "https://playground.wordpress.net/blueprint-schema.json",
-	"meta": {
-		"title": "Claude Lévy-Desruet – démo du thème",
-		"description": "Thème WordPress sur mesure « Conseil conjugal »"
-	},
 	"landingPage": "/",
 	"preferredVersions": {
 		"php": "8.2",
