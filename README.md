@@ -51,6 +51,6 @@ Tout le contenu reste modifiable dans l'éditeur de blocs. Les sections sont aus
 
 ## Démo en ligne (WordPress Playground)
 
-https://playground.wordpress.net/?blueprint-url=https://raw.githubusercontent.com/Diemsy/conseil-conjugal/main/blueprint-demo.json
+https://playground.wordpress.net/?storage=temp&blueprint-url=https://raw.githubusercontent.com/Diemsy/conseil-conjugal/main/blueprint-demo.json
 
 Chaque ouverture crée un site neuf dans le navigateur (rien n'est conservé). Administration : `/wp-admin`, identifiants `admin` / `password`.
