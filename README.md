@@ -48,3 +48,9 @@ Tout le contenu reste modifiable dans l'éditeur de blocs. Les sections sont aus
 - Compléter les mentions légales (SIRET, hébergeur, crédits).
 - Héberger les polices localement pour le RGPD (elles sont chargées depuis Google Fonts).
 - Ajouter les deux avis Google encore incomplets (D.-M. S., J. D.) dans `patterns/temoignages.php`.
+
+## Démo en ligne (WordPress Playground)
+
+https://playground.wordpress.net/?blueprint-url=https://raw.githubusercontent.com/Diemsy/conseil-conjugal/main/blueprint-demo.json
+
+Chaque ouverture crée un site neuf dans le navigateur (rien n'est conservé). Administration : `/wp-admin`, identifiants `admin` / `password`.
