@@ -65,27 +65,27 @@
 <div class="wp-block-column" style="flex-basis:58%"><!-- wp:group {"className":"cc-goals","layout":{"type":"grid","minimumColumnWidth":"14rem"}} -->
 <div class="wp-block-group cc-goals"><!-- wp:group {"className":"cc-goal cc-ico-fleche","layout":{"type":"default"}} -->
 <div class="wp-block-group cc-goal cc-ico-fleche"><!-- wp:heading {"level":3} -->
-<h3 class="wp-block-heading">Dépasser la crise</h3>
+<h3 class="wp-block-heading">Apaiser les tensions</h3>
 <!-- /wp:heading -->
 
 <!-- wp:paragraph -->
-<p>Prendre du recul sur la situation et retrouver un peu d’apaisement.</p>
+<p>Sortir de l’escalade, prendre du recul et retrouver un peu de calme.</p>
 <!-- /wp:paragraph --></div>
 <!-- /wp:group -->
 
 <!-- wp:group {"className":"cc-goal cc-ico-dialogue","layout":{"type":"default"}} -->
 <div class="wp-block-group cc-goal cc-ico-dialogue"><!-- wp:heading {"level":3} -->
-<h3 class="wp-block-heading">Rétablir la communication</h3>
+<h3 class="wp-block-heading">Rétablir le dialogue</h3>
 <!-- /wp:heading -->
 
 <!-- wp:paragraph -->
-<p>Réapprendre à se parler et à s’écouter, sans jugement.</p>
+<p>Réapprendre à se parler et à s’écouter, de façon constructive et sans jugement.</p>
 <!-- /wp:paragraph --></div>
 <!-- /wp:group -->
 
 <!-- wp:group {"className":"cc-goal cc-ico-loupe","layout":{"type":"default"}} -->
 <div class="wp-block-group cc-goal cc-ico-loupe"><!-- wp:heading {"level":3} -->
-<h3 class="wp-block-heading">Comprendre les difficultés</h3>
+<h3 class="wp-block-heading">Comprendre ce qui se joue</h3>
 <!-- /wp:heading -->
 
 <!-- wp:paragraph -->
@@ -95,16 +95,30 @@
 
 <!-- wp:group {"className":"cc-goal cc-ico-maison","layout":{"type":"default"}} -->
 <div class="wp-block-group cc-goal cc-ico-maison"><!-- wp:heading {"level":3} -->
-<h3 class="wp-block-heading">Reconstruire un projet</h3>
+<h3 class="wp-block-heading">Décider sereinement</h3>
 <!-- /wp:heading -->
 
 <!-- wp:paragraph -->
-<p>Construire un nouveau projet de vie, seul(e), en couple ou en famille.</p>
+<p>Prendre des décisions plus apaisées pour votre avenir, seul(e), en couple ou en famille.</p>
 <!-- /wp:paragraph --></div>
 <!-- /wp:group --></div>
 <!-- /wp:group --></div>
 <!-- /wp:column --></div>
 <!-- /wp:columns --></div>
+<!-- /wp:group -->
+
+<!-- wp:group {"align":"full","className":"cc-band cc-sable","layout":{"type":"constrained"}} -->
+<div class="wp-block-group alignfull cc-band cc-sable"><!-- wp:heading {"className":"cc-narrow"} -->
+<h2 class="wp-block-heading cc-narrow">Consulter, ce n’est pas un échec</h2>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph {"className":"cc-lead cc-narrow"} -->
+<p class="cc-lead cc-narrow">C’est au contraire une démarche courageuse pour comprendre ce qui se passe, sortir des blocages et retrouver une relation plus apaisée.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph {"className":"cc-narrow"} -->
+<p class="cc-narrow">Chaque couple, chaque famille est unique. Mon rôle est de vous offrir un espace neutre, bienveillant et structurant pour avancer ensemble.</p>
+<!-- /wp:paragraph --></div>
 <!-- /wp:group -->
 
 <?php require __DIR__ . '/cta.php'; ?>

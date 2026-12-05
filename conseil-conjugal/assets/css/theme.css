@@ -99,14 +99,11 @@ img { max-width: 100%; height: auto; }
 .cc-signs li { position: relative; padding: 18px 0 18px 34px; border-bottom: 1px solid var(--cc-ligne); font-size: 18px; }
 .cc-signs li::before { content: ""; position: absolute; left: 4px; top: 1.45em; width: 16px; height: 1px; background: var(--cc-taupe); }
 
-/* Accueil : objectifs sur fond sable */
-.cc-goals-4 { grid-template-columns: repeat(4, minmax(0, 1fr)) !important; margin-top: 28px !important; }
-.cc-sable .cc-goal { background: #fff; }
-.cc-unique { margin-top: 32px !important; font-size: 18px; }
-@media (max-width: 1000px) { .cc-goals-4 { grid-template-columns: repeat(2, minmax(0, 1fr)) !important; } }
-@media (max-width: 560px) { .cc-goals-4 { grid-template-columns: minmax(0, 1fr) !important; } }
+/* Grille à deux cartes (Les séances) */
+.cc-grid-2 { grid-template-columns: repeat(2, minmax(0, 1fr)) !important; gap: var(--cc-gap) !important; }
+@media (max-width: 781px) { .cc-grid-2 { grid-template-columns: minmax(0, 1fr) !important; } }
 
-/* Accueil : cartes de consultation et appel final */
+/* Liens dans les cartes et appel final */
 .cc-card .cc-more { margin-top: 16px; font-size: 15px; }
 .cc-card .cc-more a { font-weight: 400; }
 .cc-cta-note { margin: 28px auto 0 !important; max-width: 52ch; font-family: var(--wp--preset--font-family--cormorant); font-style: italic; font-size: 22px; color: var(--cc-doux); }

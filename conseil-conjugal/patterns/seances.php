@@ -27,7 +27,7 @@
 <!-- /wp:heading -->
 
 <!-- wp:paragraph -->
-<p>Chaque séance dure une heure, en individuel ou en couple, au cabinet d’Enghien-les-Bains.</p>
+<p>Chaque séance dure une heure, en individuel ou en couple, au cabinet d’Enghien-les-Bains ou en visioconférence.</p>
 <!-- /wp:paragraph --></div>
 <!-- /wp:column -->
 
@@ -133,4 +133,36 @@
 <!-- wp:paragraph {"className":"cc-ethic"} -->
 <p class="cc-ethic">Je suis tenue au secret professionnel et j’exerce dans le respect du code de déontologie de la profession.</p>
 <!-- /wp:paragraph --></div>
+<!-- /wp:group -->
+
+<!-- wp:group {"align":"full","className":"cc-band","layout":{"type":"constrained"}} -->
+<div class="wp-block-group alignfull cc-band"><!-- wp:heading -->
+<h2 class="wp-block-heading">Au cabinet ou à distance</h2>
+<!-- /wp:heading -->
+
+<!-- wp:group {"className":"cc-grid-2","layout":{"type":"grid","columnCount":2,"minimumColumnWidth":null}} -->
+<div class="wp-block-group cc-grid-2"><!-- wp:group {"className":"cc-card","layout":{"type":"default"}} -->
+<div class="wp-block-group cc-card"><!-- wp:heading {"level":3} -->
+<h3 class="wp-block-heading">Au cabinet d’Enghien-les-Bains</h3>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph -->
+<p>Je vous accueille à Enghien-les-Bains (Val-d’Oise, proche Paris), dans un cadre confidentiel et sécurisant.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph {"className":"cc-more"} -->
+<p class="cc-more"><a href="<?php echo esc_url( cc_page_url( 'prendre-rendez-vous' ) ); ?>">Adresse et accès</a></p>
+<!-- /wp:paragraph --></div>
+<!-- /wp:group -->
+
+<!-- wp:group {"className":"cc-card","layout":{"type":"default"}} -->
+<div class="wp-block-group cc-card"><!-- wp:heading {"level":3} -->
+<h3 class="wp-block-heading">En visioconférence</h3>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph -->
+<p>Des consultations à distance sont également possibles, quand il est difficile de se déplacer.</p>
+<!-- /wp:paragraph --></div>
+<!-- /wp:group --></div>
+<!-- /wp:group --></div>
 <!-- /wp:group -->
