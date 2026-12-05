@@ -45,3 +45,4 @@ add_action(
 
 require get_theme_file_path( 'inc/contact-form.php' );
 require get_theme_file_path( 'inc/setup.php' );
+require get_theme_file_path( 'inc/seo.php' );

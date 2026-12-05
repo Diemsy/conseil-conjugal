@@ -12,7 +12,7 @@ defined( 'ABSPATH' ) || exit;
  */
 function cc_pages() {
 	return array(
-		'accueil'             => array( 'Accueil', 'accueil', '', 0 ),
+		'accueil'             => array( 'Accueil', 'accueil', 'Thérapie de couple à Enghien-les-Bains : conseillère conjugale et familiale, je vous aide à apaiser les tensions et à retrouver le dialogue. Au cabinet ou en visio.', 0 ),
 		'pourquoi-consulter'  => array( 'Pourquoi consulter', 'pourquoi-consulter', 'Le conseil conjugal et familial offre un espace d’écoute aux personnes seules, aux couples et aux familles.', 1 ),
 		'les-seances'         => array( 'Les séances', 'seances', 'Comment se déroulent les entretiens, et ce que je vous propose.', 2 ),
 		'qui-suis-je'         => array( 'Qui suis-je', 'qui-suis-je', 'Claude Lévy-Desruet, conseillère conjugale et familiale à Enghien-les-Bains.', 3 ),
