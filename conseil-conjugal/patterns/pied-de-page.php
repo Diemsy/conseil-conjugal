@@ -10,7 +10,7 @@
 <!-- wp:group {"align":"full","className":"cc-footer","layout":{"type":"default"}} -->
 <div class="wp-block-group alignfull cc-footer"><!-- wp:group {"className":"cc-footer-in","layout":{"type":"flex","flexWrap":"wrap","justifyContent":"space-between"}} -->
 <div class="wp-block-group cc-footer-in"><!-- wp:paragraph -->
-<p>© <?php echo esc_html( gmdate( 'Y' ) ); ?> Claude Lévy-Desruet · Conseillère conjugale et familiale · Enghien-les-Bains</p>
+<p>© <?php echo esc_html( gmdate( 'Y' ) ); ?> Claude Lévy-Desruet · Conseillère conjugale et familiale à Enghien-les-Bains (Val-d’Oise), près de Paris</p>
 <!-- /wp:paragraph -->
 
 <!-- wp:paragraph -->

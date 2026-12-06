@@ -41,6 +41,22 @@ Tout le contenu reste modifiable dans l'éditeur de blocs. Les sections sont aus
 4. Réglages → Général : titre « Claude Lévy-Desruet », slogan « Conseil conjugal et familial · Enghien-les-Bains », e-mail d'administration = adresse qui doit recevoir les demandes de rendez-vous.
 5. Installer une extension SMTP (par exemple WP Mail SMTP) pour que les e-mails du formulaire arrivent bien.
 
+## Référencement (SEO)
+
+Géré par `conseil-conjugal/inc/seo.php`. Tout se désactive seul si une extension SEO (Yoast, Rank Math…) est installée.
+
+- **Titres et descriptions Google** : un par page, avec « Enghien-les-Bains », dans `cc_seo_pages()`.
+- **Partage sur les réseaux** (Open Graph, X/Twitter) : image `assets/images/partage.jpg` (1200 × 630).
+- **Données structurées** (schema.org) : cabinet (`ProfessionalService`, adresse, coordonnées GPS, communes desservies, tarif), conseillère (`Person`, ANCCEF), site, page et fil d’Ariane. Coordonnées et communes dans `cc_cabinet()`.
+- **Plan du site** `/wp-sitemap.xml` : uniquement les pages utiles ; mentions légales en `noindex`.
+- **Langue** : `lang="fr-FR"`, même si l’administration est en anglais.
+- Pas de balise `meta keywords` : Google l’ignore et Bing la considère comme de la suroptimisation.
+
+Après la mise en ligne :
+1. Déclarer le site dans Google Search Console et Bing Webmaster Tools, et y envoyer `/wp-sitemap.xml`.
+2. Tester une page sur https://search.google.com/test/rich-results.
+3. Ajouter l’adresse de la fiche Google Business Profile (et Doctolib, ANCCEF…) dans `'profils'` de `cc_cabinet()`.
+
 ## Reste à faire
 
 - Remplacer la photo provisoire (page d'accueil) par la photo de Claude Lévy-Desruet.

@@ -25,8 +25,20 @@
 
 <!-- wp:list-item -->
 <li><strong>Cabinet</strong>Résidence Nathalie, Bât. A<br>60 rue de La Coussaye<br>95880 Enghien-les-Bains</li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li><strong>Accès</strong>Gare d’Enghien-les-Bains, ligne H depuis Paris Gare du Nord</li>
+<!-- /wp:list-item -->
+
+<!-- wp:list-item -->
+<li><strong>À distance</strong>Consultations en visioconférence</li>
 <!-- /wp:list-item --></ul>
-<!-- /wp:list --></div>
+<!-- /wp:list -->
+
+<!-- wp:paragraph {"className":"cc-zone"} -->
+<p class="cc-zone">Je reçois des couples et des familles d’Enghien-les-Bains et des communes voisines du Val-d’Oise : Montmorency, Saint-Gratien, Soisy-sous-Montmorency, Deuil-la-Barre, Eaubonne, Ermont, Sannois, Argenteuil, ainsi que d’Épinay-sur-Seine et de Paris. Si vous habitez plus loin, la visio est possible.</p>
+<!-- /wp:paragraph --></div>
 <!-- /wp:column -->
 
 <!-- wp:column {"width":"58%"} -->

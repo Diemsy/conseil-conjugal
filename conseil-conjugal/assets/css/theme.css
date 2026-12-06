@@ -242,6 +242,7 @@ img { max-width: 100%; height: auto; }
 .cc-coord li:first-child { border-top: 1px solid var(--cc-ligne); }
 .cc-coord strong { display: block; font-size: 14px; font-weight: 300; color: var(--cc-doux); }
 .cc-coord a { text-decoration: none; font-weight: 400; }
+.cc-zone { margin-top: 24px; font-size: 15px; color: var(--cc-doux); }
 /* Formulaire de contact */
 .cc-form {
 	--cc-err: #a3402f;

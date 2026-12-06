@@ -49,6 +49,15 @@ function cc_pattern_content( $file ) {
  * Crée les pages manquantes (sans toucher à celles qui existent), puis la page d'accueil et le menu.
  */
 function cc_installer_site() {
+	// Contenu de démonstration de WordPress (« Hello world! », « Sample Page ») : à la corbeille s'il n'a pas été modifié,
+	// pour qu'il n'apparaisse ni sur Google ni dans le plan du site.
+	foreach ( array( array( 'hello-world', 'post' ), array( 'sample-page', 'page' ) ) as $demo ) {
+		$p = get_page_by_path( $demo[0], OBJECT, $demo[1] );
+		if ( $p && $p->post_modified_gmt === $p->post_date_gmt ) {
+			wp_trash_post( $p->ID );
+		}
+	}
+
 	$pages = cc_pages();
 	$ids   = array();
 

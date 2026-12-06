@@ -13,7 +13,7 @@
 <!-- /wp:heading -->
 
 <!-- wp:paragraph {"className":"cc-hero-lead"} -->
-<p class="cc-hero-lead">Conseillère conjugale et familiale, je vous reçois en couple, mais aussi seul(e) ou en famille, au cabinet ou en visioconférence.</p>
+<p class="cc-hero-lead">Conseillère conjugale et familiale, je vous reçois en couple, mais aussi seul(e) ou en famille, au cabinet d’Enghien-les-Bains, près de Paris, ou en visioconférence.</p>
 <!-- /wp:paragraph -->
 
 <!-- wp:buttons -->
