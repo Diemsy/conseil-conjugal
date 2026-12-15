@@ -87,7 +87,7 @@
 <!-- /wp:paragraph -->
 
 <!-- wp:paragraph {"className":"cc-more"} -->
-<p class="cc-more"><a href="<?php echo esc_url( cc_page_url( 'pourquoi-consulter' ) ); ?>">Lire la suite</a></p>
+<p class="cc-more"><a href="<?php echo esc_url( cc_page_url( 'pourquoi-consulter' ) ); ?>">Lire la suite<span class="cc-sr"> : Pourquoi consulter</span></a></p>
 <!-- /wp:paragraph --></div>
 <!-- /wp:group -->
 
@@ -101,7 +101,7 @@
 <!-- /wp:paragraph -->
 
 <!-- wp:paragraph {"className":"cc-more"} -->
-<p class="cc-more"><a href="<?php echo esc_url( cc_page_url( 'les-seances' ) ); ?>">Lire la suite</a></p>
+<p class="cc-more"><a href="<?php echo esc_url( cc_page_url( 'les-seances' ) ); ?>">Lire la suite<span class="cc-sr"> : Les séances</span></a></p>
 <!-- /wp:paragraph --></div>
 <!-- /wp:group -->
 
@@ -115,7 +115,7 @@
 <!-- /wp:paragraph -->
 
 <!-- wp:paragraph {"className":"cc-more"} -->
-<p class="cc-more"><a href="<?php echo esc_url( cc_page_url( 'qui-suis-je' ) ); ?>">Lire la suite</a></p>
+<p class="cc-more"><a href="<?php echo esc_url( cc_page_url( 'qui-suis-je' ) ); ?>">Lire la suite<span class="cc-sr"> : Qui suis-je</span></a></p>
 <!-- /wp:paragraph --></div>
 <!-- /wp:group --></div>
 <!-- /wp:group --></div>

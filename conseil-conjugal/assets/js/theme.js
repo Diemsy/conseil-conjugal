@@ -16,7 +16,9 @@
 		var reduce = window.matchMedia( '(prefers-reduced-motion: reduce)' );
 
 		track.setAttribute( 'tabindex', '0' );
-		track.setAttribute( 'aria-label', 'Avis Google, faire défiler' );
+		track.setAttribute( 'role', 'region' );
+		track.setAttribute( 'aria-roledescription', 'carrousel' );
+		track.setAttribute( 'aria-label', 'Avis Google, faire défiler avec les flèches' );
 
 		function step( dir ) {
 			var card = track.firstElementChild;

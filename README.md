@@ -57,12 +57,22 @@ Après la mise en ligne :
 2. Tester une page sur https://search.google.com/test/rich-results.
 3. Ajouter l’adresse de la fiche Google Business Profile (et Doctolib, ANCCEF…) dans `'profils'` de `cc_cabinet()`.
 
+## Performance et accessibilité
+
+Audit de décembre 2026 (Lighthouse mobile, axe-core en 1280 et 375 px) : performance 96 à 98 sur mobile, accessibilité 100, bonnes pratiques 100, aucune erreur axe (WCAG 2.2 AA).
+
+- Polices hébergées dans le thème (`assets/fonts`, licence SIL OFL) et préchargées : aucun appel à Google.
+- Marcheurs animés dans un calque séparé (`assets/images/marcheurs.svg`) : l’animation ne bloque plus le téléphone.
+- Script emoji de WordPress désactivé.
+- Contrastes au niveau AA (taupe `#80645f`, pied de page `#806863`).
+
 ## Reste à faire
 
 - Remplacer la photo provisoire (page d'accueil) par la photo de Claude Lévy-Desruet.
 - Ajouter l'extrait audio IDFM 98 (bloc Audio dans la page Qui suis-je).
 - Compléter les mentions légales (SIRET, hébergeur, crédits).
-- Héberger les polices localement pour le RGPD (elles sont chargées depuis Google Fonts).
+- Chez l’hébergeur : activer la compression gzip/brotli et un cache de pages, PHP 8.2 ou plus.
+- Remplacer l’icône provisoire (`assets/images/icone-*.png`) par une icône définitive dans Réglages > Général, si souhaité.
 - Ajouter les deux avis Google encore incomplets (D.-M. S., J. D.) dans `patterns/temoignages.php`.
 
 ## Démo en ligne (WordPress Playground)

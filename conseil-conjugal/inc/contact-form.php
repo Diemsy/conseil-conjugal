@@ -39,19 +39,19 @@ function cc_formulaire_contact() {
 		<div class="cc-field">
 			<label for="cc-nom">Nom <span class="cc-req" aria-hidden="true">*</span></label>
 			<input id="cc-nom" name="cc_nom" autocomplete="name" required minlength="2" maxlength="100" aria-describedby="cc-nom-err">
-			<p class="cc-err" id="cc-nom-err"></p>
+			<p class="cc-err" aria-live="polite" id="cc-nom-err"></p>
 		</div>
 
 		<div class="cc-field">
 			<label for="cc-tel">Téléphone</label>
 			<input id="cc-tel" name="cc_tel" type="tel" autocomplete="tel" inputmode="tel" maxlength="20" data-cc-tel aria-describedby="cc-tel-err">
-			<p class="cc-err" id="cc-tel-err"></p>
+			<p class="cc-err" aria-live="polite" id="cc-tel-err"></p>
 		</div>
 
 		<div class="cc-field cc-full">
 			<label for="cc-email">E-mail <span class="cc-req" aria-hidden="true">*</span></label>
 			<input id="cc-email" name="cc_email" type="email" autocomplete="email" required maxlength="150" aria-describedby="cc-email-err">
-			<p class="cc-err" id="cc-email-err"></p>
+			<p class="cc-err" aria-live="polite" id="cc-email-err"></p>
 		</div>
 
 		<fieldset class="cc-field cc-full cc-choice">
@@ -77,7 +77,7 @@ function cc_formulaire_contact() {
 				<span class="cc-box" aria-hidden="true"></span>
 				<span>J’accepte que ces informations soient utilisées pour me recontacter. Elles ne sont ni conservées sur le site ni transmises à des tiers. <span class="cc-req" aria-hidden="true">*</span></span>
 			</label>
-			<p class="cc-err" id="cc-consent-err"></p>
+			<p class="cc-err" aria-live="polite" id="cc-consent-err"></p>
 		</div>
 
 		<div class="cc-full cc-submit">

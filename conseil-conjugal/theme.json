@@ -17,18 +17,29 @@
 				{ "slug": "sable-fonce", "name": "Sable foncé", "color": "#e7d9c6" },
 				{ "slug": "ciel", "name": "Ciel", "color": "#fbf4ec" },
 				{ "slug": "ligne", "name": "Filet", "color": "#e2d6c8" },
-				{ "slug": "taupe", "name": "Taupe", "color": "#8e706b" },
+				{ "slug": "taupe", "name": "Taupe", "color": "#80645f" },
 				{ "slug": "doux", "name": "Texte doux", "color": "#6d605a" },
 				{ "slug": "encre", "name": "Encre", "color": "#2e2622" },
-				{ "slug": "pied", "name": "Pied de page", "color": "#8a726d" }
+				{ "slug": "pied", "name": "Pied de page", "color": "#806863" }
 			]
 		},
 		"typography": {
 			"defaultFontSizes": false,
 			"fluid": true,
 			"fontFamilies": [
-				{ "slug": "cormorant", "name": "Cormorant Garamond", "fontFamily": "\"Cormorant Garamond\", Georgia, serif" },
-				{ "slug": "jost", "name": "Jost", "fontFamily": "Jost, \"Helvetica Neue\", Arial, sans-serif" }
+				{
+					"slug": "cormorant", "name": "Cormorant Garamond", "fontFamily": "\"Cormorant Garamond\", Georgia, serif",
+					"fontFace": [
+						{ "fontFamily": "Cormorant Garamond", "fontStyle": "normal", "fontWeight": "300 700", "fontDisplay": "swap", "src": [ "file:./assets/fonts/cormorant-garamond.woff2" ] },
+						{ "fontFamily": "Cormorant Garamond", "fontStyle": "italic", "fontWeight": "300 700", "fontDisplay": "swap", "src": [ "file:./assets/fonts/cormorant-garamond-italic.woff2" ] }
+					]
+				},
+				{
+					"slug": "jost", "name": "Jost", "fontFamily": "Jost, \"Helvetica Neue\", Arial, sans-serif",
+					"fontFace": [
+						{ "fontFamily": "Jost", "fontStyle": "normal", "fontWeight": "100 900", "fontDisplay": "swap", "src": [ "file:./assets/fonts/jost.woff2" ] }
+					]
+				}
 			],
 			"fontSizes": [
 				{ "slug": "small", "name": "Petit", "size": "15px", "fluid": false },
