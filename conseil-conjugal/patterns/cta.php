@@ -21,6 +21,10 @@
 <!-- /wp:button -->
 
 <!-- wp:button {"className":"is-style-outline"} -->
+<div class="wp-block-button is-style-outline"><a class="wp-block-button__link wp-element-button" href="<?php echo esc_url( cc_page_url( 'prendre-rendez-vous' ) . '#reservation' ); ?>">Réserver en visio</a></div>
+<!-- /wp:button -->
+
+<!-- wp:button {"className":"is-style-outline"} -->
 <div class="wp-block-button is-style-outline"><a class="wp-block-button__link wp-element-button" href="<?php echo esc_url( cc_page_url( 'prendre-rendez-vous' ) . '#formulaire' ); ?>">Écrire un message</a></div>
 <!-- /wp:button --></div>
 <!-- /wp:buttons -->

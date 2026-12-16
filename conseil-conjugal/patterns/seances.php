@@ -62,7 +62,7 @@
 
 <!-- wp:group {"className":"cc-rdv cc-sable","layout":{"type":"flex","flexWrap":"wrap","verticalAlignment":"center"}} -->
 <div class="wp-block-group cc-rdv cc-sable"><!-- wp:paragraph -->
-<p>Les consultations ont lieu uniquement sur rendez-vous, par téléphone au <a class="cc-nowrap" href="tel:+33663952478">06 63 95 24 78</a> ou via le formulaire de contact.</p>
+<p>Les consultations ont lieu uniquement sur rendez-vous, par téléphone au <a class="cc-nowrap" href="tel:+33663952478">06 63 95 24 78</a> ou via le formulaire de contact. Les consultations en visio se réservent aussi directement en ligne.</p>
 <!-- /wp:paragraph -->
 
 <!-- wp:buttons -->
@@ -161,7 +161,7 @@
 <!-- /wp:heading -->
 
 <!-- wp:paragraph -->
-<p>Des consultations à distance sont également possibles, quand il est difficile de se déplacer.</p>
+<p>Des consultations à distance sont également possibles, quand il est difficile de se déplacer. <a href="<?php echo esc_url( cc_page_url( 'prendre-rendez-vous' ) . '#reservation' ); ?>">Réserver une visio en ligne</a></p>
 <!-- /wp:paragraph --></div>
 <!-- /wp:group --></div>
 <!-- /wp:group --></div>

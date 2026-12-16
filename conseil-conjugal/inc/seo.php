@@ -63,7 +63,7 @@ function cc_seo_pages() {
 		),
 		'prendre-rendez-vous' => array(
 			'Prendre rendez-vous | Conseillère conjugale à Enghien-les-Bains',
-			'Prenez rendez-vous avec une conseillère conjugale à Enghien-les-Bains (95880), ligne H depuis Paris Gare du Nord : 06 63 95 24 78 ou formulaire en ligne.',
+			'Réservez en ligne une consultation en visio, ou prenez rendez-vous au cabinet d’Enghien-les-Bains (95880), ligne H depuis Paris Gare du Nord : 06 63 95 24 78.',
 		),
 	);
 }
@@ -308,7 +308,16 @@ add_action(
 			$page['@type']      = array( 'WebPage', 'ProfilePage' );
 			$page['mainEntity'] = array( '@id' => $person );
 		} elseif ( is_page( 'prendre-rendez-vous' ) ) {
-			$page['@type'] = array( 'WebPage', 'ContactPage' );
+			$page['@type']           = array( 'WebPage', 'ContactPage' );
+			$page['potentialAction'] = array(
+				'@type'  => 'ReserveAction',
+				'name'   => 'Réserver une consultation en visio',
+				'target' => array(
+					'@type'          => 'EntryPoint',
+					'urlTemplate'    => $url . '#reservation',
+					'actionPlatform' => array( 'https://schema.org/DesktopWebPlatform', 'https://schema.org/MobileWebPlatform' ),
+				),
+			);
 		}
 
 		if ( ! is_front_page() ) {

@@ -16,7 +16,7 @@ function cc_pages() {
 		'pourquoi-consulter'  => array( 'Pourquoi consulter', 'pourquoi-consulter', 'Le conseil conjugal et familial offre un espace d’écoute aux personnes seules, aux couples et aux familles.', 1 ),
 		'les-seances'         => array( 'Les séances', 'seances', 'Comment se déroulent les entretiens, et ce que je vous propose.', 2 ),
 		'qui-suis-je'         => array( 'Qui suis-je', 'qui-suis-je', 'Claude Lévy-Desruet, conseillère conjugale et familiale à Enghien-les-Bains.', 3 ),
-		'prendre-rendez-vous' => array( 'Prendre RDV', 'prendre-rendez-vous', 'Appelez-moi ou laissez un message : je vous recontacte pour fixer un premier entretien.', 4 ),
+		'prendre-rendez-vous' => array( 'Prendre RDV', 'prendre-rendez-vous', 'Réservez une consultation en visio en ligne, appelez-moi ou laissez un message pour un rendez-vous au cabinet.', 4 ),
 		'mentions-legales'    => array( 'Mentions légales', 'mentions-legales', 'Informations légales et protection de vos données.', 20 ),
 	);
 }
@@ -49,6 +49,8 @@ function cc_pattern_content( $file ) {
  * Crée les pages manquantes (sans toucher à celles qui existent), puis la page d'accueil et le menu.
  */
 function cc_installer_site() {
+	update_option( 'cc_site_installe', CC_VERSION );
+
 	// Contenu de démonstration de WordPress (« Hello world! », « Sample Page ») : à la corbeille s'il n'a pas été modifié,
 	// pour qu'il n'apparaisse ni sur Google ni dans le plan du site.
 	foreach ( array( array( 'hello-world', 'post' ), array( 'sample-page', 'page' ) ) as $demo ) {
@@ -131,3 +133,17 @@ function cc_installer_site() {
 	}
 }
 add_action( 'after_switch_theme', 'cc_installer_site' );
+
+/*
+ * Filet de sécurité : si l'activation n'a pas déclenché l'installation (cas rencontré sous Playground),
+ * elle est faite une fois, à la première visite. Les pages supprimées ensuite ne sont pas recréées.
+ */
+add_action(
+	'init',
+	function () {
+		if ( ! get_option( 'cc_site_installe' ) ) {
+			cc_installer_site();
+		}
+	},
+	20
+);

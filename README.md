@@ -57,6 +57,18 @@ Après la mise en ligne :
 2. Tester une page sur https://search.google.com/test/rich-results.
 3. Ajouter l’adresse de la fiche Google Business Profile (et Doctolib, ANCCEF…) dans `'profils'` de `cc_cabinet()`.
 
+## Réservation en ligne des consultations en visio
+
+Page Prendre RDV, ancre `#reservation` (`inc/reservation.php`, script dans `assets/js/theme.js`).
+
+- **Réglages** : menu *Rendez-vous › Réglages* dans l’administration : plages horaires par jour, durée des séances, pause, délai minimum (24 h), réservation jusqu’à 60 jours, congés, lien de visio, e-mail de réception.
+  Les plages par défaut (lundi et mercredi 18 h-20 h, samedi 10 h-12 h) sont des exemples à remplacer par les vraies disponibilités.
+- **Rendez-vous réservés** : menu *Rendez-vous*. Mettre un rendez-vous à la corbeille libère le créneau (prévenir la personne).
+- **E-mails** : confirmation à la personne (avec le lien de visio et un fichier agenda .ics) et notification à la praticienne. Installer une extension SMTP (WP Mail SMTP) chez l’hébergeur pour fiabiliser l’envoi.
+- **Lien de visio** : la salle permanente indiquée dans les réglages (Google Meet, Zoom…), sinon une salle Jitsi Meet créée pour chaque rendez-vous.
+- **RGPD** : rendez-vous effacés automatiquement 3 mois après la séance ; à mentionner dans les mentions légales.
+- Le paiement en ligne n’est pas géré : la phrase « modalités de règlement » de l’e-mail est modifiable dans les réglages.
+
 ## Performance et accessibilité
 
 Audit de décembre 2026 (Lighthouse mobile, axe-core en 1280 et 375 px) : performance 96 à 98 sur mobile, accessibilité 100, bonnes pratiques 100, aucune erreur axe (WCAG 2.2 AA).

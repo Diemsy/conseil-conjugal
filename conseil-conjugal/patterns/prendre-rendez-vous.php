@@ -3,12 +3,26 @@
  * Title: Page Prendre rendez-vous
  * Slug: conseil-conjugal/prendre-rendez-vous
  * Categories: conseil-conjugal
- * Description: Coordonnées et formulaire de contact.
+ * Description: Réservation en visio, coordonnées et formulaire de contact.
  * Post Types: page
  */
 ?>
-<!-- wp:group {"align":"full","className":"cc-band","layout":{"type":"constrained"}} -->
-<div class="wp-block-group alignfull cc-band"><!-- wp:columns {"className":"cc-contact"} -->
+<!-- wp:group {"align":"full","anchor":"reservation","className":"cc-band","layout":{"type":"constrained","contentSize":"1180px"}} -->
+<div id="reservation" class="wp-block-group alignfull cc-band"><!-- wp:heading -->
+<h2 class="wp-block-heading">Réserver une consultation en visio</h2>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph {"className":"cc-soft cc-narrow"} -->
+<p class="cc-soft cc-narrow">Consultez mes disponibilités et réservez le jour et l’heure qui vous conviennent. Le lien de connexion vous est envoyé par e-mail.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:shortcode -->
+[cc_reservation_visio]
+<!-- /wp:shortcode --></div>
+<!-- /wp:group -->
+
+<!-- wp:group {"align":"full","className":"cc-band cc-sable","layout":{"type":"constrained"}} -->
+<div class="wp-block-group alignfull cc-band cc-sable"><!-- wp:columns {"className":"cc-contact"} -->
 <div class="wp-block-columns cc-contact"><!-- wp:column {"width":"42%"} -->
 <div class="wp-block-column" style="flex-basis:42%"><!-- wp:heading -->
 <h2 class="wp-block-heading">Me contacter</h2>

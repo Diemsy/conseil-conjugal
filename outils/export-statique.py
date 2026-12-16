@@ -10,7 +10,8 @@ La copie :
 - télécharge chaque page et les fichiers qu'elle utilise (CSS, JS, polices, images) ;
 - réécrit les adresses pour le chemin public de GitHub Pages ;
 - interdit l'indexation (noindex) : c'est une démo, le vrai site ne doit pas être concurrencé ;
-- désactive l'envoi du formulaire, sans serveur derrière.
+- désactive l'envoi du formulaire et de la réservation en visio, sans serveur derrière ;
+  les créneaux affichés sont ceux du jour de l'export : relancer l'export régulièrement.
 """
 import os
 import re
@@ -107,6 +108,9 @@ def main():
         html = re.sub(r"<meta name=['\"]robots['\"][^>]*>", '', html)
         html = html.replace('<head>', '<head>\n<meta name="robots" content="noindex, nofollow">', 1)
         html = re.sub(r'(<body[^>]*>)', r'\1' + BANDEAU, html, count=1)
+        if 'cc-rdv-data' in html:
+            # Réservation en visio : démonstration, rien n'est enregistré.
+            html = html.replace('<head>', '<head>\n<script>window.ccDemo = true;</script>', 1)
         if 'id="formulaire"' in html:
             html = re.sub(r'action="[^"]*admin-post\.php"', 'action="#formulaire"', html)
             html = html.replace('</body>', DEMO_FORMULAIRE + '</body>')
