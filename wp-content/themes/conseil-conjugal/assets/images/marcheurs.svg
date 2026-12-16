@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1440 720" preserveAspectRatio="xMidYMax slice">
+<style>
+#marcheurs{offset-path:path('M948 720 C980 650 900 600 930 540 C960 486 1020 470 1012 432 C1006 404 1040 380 1063 352');offset-rotate:0deg;animation:marche 26s ease-in-out infinite alternate}
+@keyframes marche{from{offset-distance:4%}to{offset-distance:52%}}
+@media (prefers-reduced-motion:reduce){#marcheurs{animation:none;offset-distance:22%}}
+</style>
+<g id="marcheurs"><g transform="translate(-10 -40)"><circle cx="5" cy="5" r="4.2" fill="#a5876b"/><path d="M1 11 h8 l1 16 h-10z" fill="#a5876b"/><path d="M2 27 l-1 12 M8 27 l1 12" stroke="#a5876b" stroke-width="2.4"/><circle cx="17" cy="7" r="4" fill="#a5876b"/><path d="M13 13 h8 l2 14 h-12z" fill="#a5876b"/><path d="M14 27 l-1 12 M20 27 l1 12" stroke="#a5876b" stroke-width="2.4"/></g></g>
+</svg>
