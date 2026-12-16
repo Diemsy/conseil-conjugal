@@ -75,7 +75,21 @@ Audit de décembre 2026 (Lighthouse mobile, axe-core en 1280 et 375 px) : perfor
 - Remplacer l’icône provisoire (`assets/images/icone-*.png`) par une icône définitive dans Réglages > Général, si souhaité.
 - Ajouter les deux avis Google encore incomplets (D.-M. S., J. D.) dans `patterns/temoignages.php`.
 
-## Démo en ligne (WordPress Playground)
+## Démo à partager
+
+https://diemsy.github.io/conseil-conjugal/
+
+Copie statique du site (GitHub Pages, branche `gh-pages`) : s'ouvre partout, y compris sur téléphone depuis une messagerie. Le formulaire n'envoie rien et les pages ne sont pas indexées par Google. Pour la mettre à jour, lancer le site en local puis :
+
+```
+python3 outils/export-statique.py
+```
+
+et publier le dossier `_site` sur la branche `gh-pages`.
+
+## Démo WordPress avec administration (Playground)
+
+À ouvrir sur ordinateur, dans Chrome ou Firefox (pas depuis une messagerie ni en navigation privée).
 
 https://playground.wordpress.net/?storage=temp&blueprint-url=https://raw.githubusercontent.com/Diemsy/conseil-conjugal/main/blueprint-demo.json
 
